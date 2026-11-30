@@ -18,6 +18,19 @@ TFT display for basic information such as time, temperature, and battery status 
 
 Rechargeable battery-powered operation.
 
+
+
+<img width="1230" height="728" alt="image" src="https://github.com/user-attachments/assets/a71a6360-65e7-4c6d-92b5-688a9d65b602" />
+
+<img width="1275" height="750" alt="image" src="https://github.com/user-attachments/assets/84fdd3ac-43be-4264-961c-d904246f5b11" />
+
+<img width="1038" height="666" alt="image" src="https://github.com/user-attachments/assets/1aec9e2a-a379-440a-962c-c2486cf28f71" />
+
+SCHEMATIC 
+<img width="1273" height="680" alt="image" src="https://github.com/user-attachments/assets/c2fd0c1b-8803-478d-b070-4c727b1fd07f" />
+
+
+
 <<<Electronics and Components and BOM>>>
 
 
@@ -32,3 +45,12 @@ Rechargeable battery-powered operation.
 | IP5310 Power Module | 1 | PRICE -- {1.5$}  | [Robu](https://robu.in/product/ip5310-5v-3a-type-c-boost-power-module/) |
 | Servo Motor | 3 |  PRICE -- {4.55$} | [Robu](https://robu.in/product/towerpro-sg90-continuous-rotation-360-degree-servo-motor/) |
 | Power Switch | 3 | PRICE -- {0.15$} | [Robu](https://robu.in/product/self-lock-switch-kfc-8-5x8-5-c/) |
+| PLA | 1 | PRICE -- {12$} | [Robu](https://robu.in/product/sunlu-pla-2/) 
+| Jumper Wires | 1 | PRICE -- {0.90$} | [Robu](https://robu.in/product/male-to-male-jumper-wires-40-pin-30cm/) 
+| Jumper Wires | 1 | PRICE -- {0.53$} | [Robu]([https://robu.in/product/male-to-male-jumper-wires-40-pin-30cm/](https://robu.in/product/male-to-female-jumper-wires-40-pcs-10cm/)) 
+
+| Perf board | 1 | PRICE -- {1.3$} | [Robu](https://robu.in/product/6-x-8-cm-universal-pcb-prototype-board-single-sided-2-54mm-hole-pitch/?gad_source=1&gad_campaignid=17427802703&gbraid=0AAAAADvLFWcIRynRLytGs9821Iv0bq95l&gclid=Cj0KCQiA2rTYBhDKARIsAG12UamW4ys-5bAD6DqchTuaAS6147__sM7fvHw7kGSItGYhwqCbBZrZ6oEaAmTREALw_wcB) 
+
+
+
+TOTL PRICE = 
