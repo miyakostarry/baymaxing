@@ -43,7 +43,7 @@ SCHEMATIC
 
 | TFT Display 2.4" | 1 |  PRICE -- {7.58$}  | [Robu](https://robu.in/product/2-4-inch-spi-interface-240x320-touch-screen-tft-display-module/?gad_source=1&gad_campaignid=17416544847&gbraid=0AAAAADvLFWf8xUtD0KG6jLruwNCbjbl0t&gclid=CjwKCAiAt6_YBhA7EiwAeGntHE2z27bTwdJM3jN5yNwZkm6JX-bLe2FerUUo7moI8apMrH5jCL3twxoCeSgQAvD_BwE) |
 
-| INMP441 Microphone | 1 | PRICE -- {3.02$} | [Robu](https://www.amazon.in/Oceanlabz-INMP441-Omnidirectional-Microphone-Electronics/dp/B0GVJ2SWM8/ref=sr_1_2?dib=eyJ2IjoiMSJ9.nn8HAHv2kD1VCiY1Cg0kYWCdhmRvlg07iW3Bq57aTD_Ec40DdpUy-9XOnJRgyLQruqxVIHxQWnI-GH-pDh77OSZ4gRKy0mkvG_JaJ9YQlRvljl6t65u0G1f91rhqrE4RlaXg5YPq4J1quSRPewvM5OrGcWThxRWuBqxogDBTj0YF1GDGdnRwfpxEraFzfVM1baLAU-H-i7A9vgOaMTBQepvx2m7eQgY4_KcEux9Khz8l6LllxNKDvq9mZ03kuo7TqPg9E4p23B8Ucc3r6cLFNpGY73-qdb44t6GRfMW7dSo.nHKI_nzi6_gamtILqeDHPej7QatdKYh6IKPgqKVfeqs&dib_tag=se&keywords=inmp441&qid=1796037243&sr=8-2) |
+| INMP441 Microphone | 1 | PRICE -- {3.02$} | [amazon](https://www.amazon.in/Oceanlabz-INMP441-Omnidirectional-Microphone-Electronics/dp/B0GVJ2SWM8/ref=sr_1_2?dib=eyJ2IjoiMSJ9.nn8HAHv2kD1VCiY1Cg0kYWCdhmRvlg07iW3Bq57aTD_Ec40DdpUy-9XOnJRgyLQruqxVIHxQWnI-GH-pDh77OSZ4gRKy0mkvG_JaJ9YQlRvljl6t65u0G1f91rhqrE4RlaXg5YPq4J1quSRPewvM5OrGcWThxRWuBqxogDBTj0YF1GDGdnRwfpxEraFzfVM1baLAU-H-i7A9vgOaMTBQepvx2m7eQgY4_KcEux9Khz8l6LllxNKDvq9mZ03kuo7TqPg9E4p23B8Ucc3r6cLFNpGY73-qdb44t6GRfMW7dSo.nHKI_nzi6_gamtILqeDHPej7QatdKYh6IKPgqKVfeqs&dib_tag=se&keywords=inmp441&qid=1796037243&sr=8-2) |
 
 | MAX98357A Amplifier | 1 | PRICE -- {2.17$} | [Robu](https://robu.in/product/bgamax98357a-i2s-amplifier-breakout-module/) |
 
