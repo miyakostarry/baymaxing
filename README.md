@@ -64,7 +64,7 @@ SCHEMATIC
 
 | Perf board | 1 | PRICE -- {1.3$} | [Robu](https://robu.in/product/6-x-8-cm-universal-pcb-prototype-board-single-sided-2-54mm-hole-pitch/?gad_source=1&gad_campaignid=17427802703&gbraid=0AAAAADvLFWcIRynRLytGs9821Iv0bq95l&gclid=Cj0KCQiA2rTYBhDKARIsAG12UamW4ys-5bAD6DqchTuaAS6147__sM7fvHw7kGSItGYhwqCbBZrZ6oEaAmTREALw_wcB) 
 
-| LIPO battery 2000 mah /2500 mah | 1 | PRICE -- {6.94$} |.[Robu](https://robu.in/product/wly104050-2500mah-3-7v-single-cell-rechargeable-lipo-battery/?gad_source=1&gad_campaignid=17427802559&gbraid=0AAAAADvLFWecaOnFXyoFZoSZmjdLwAxih&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIrNtVoRT-I8f3OR0FfEjwWdrebzEPtgfVqj-wVg1eSofUqqqyKC74MaAu57EALw_wcB)
+| LIPO battery 2500 mah | 1 | PRICE -- {6.94$} |.[Robu](https://robu.in/product/wly104050-2500mah-3-7v-single-cell-rechargeable-lipo-battery/?gad_source=1&gad_campaignid=17427802559&gbraid=0AAAAADvLFWecaOnFXyoFZoSZmjdLwAxih&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIrNtVoRT-I8f3OR0FfEjwWdrebzEPtgfVqj-wVg1eSofUqqqyKC74MaAu57EALw_wcB)
 
 TOTL PRICE = 55.91$
 
